@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surat Buat Kamu</title>
+<meta name="claude:search" content="Surat digital bertema musim salju untuk minta maaf dan mengajak balikan. Amplop dibuka, surat terketik pelan, lalu ada tombol jawaban, lengkap dengan musik.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Fredoka,system-ui,sans-serif;color:#1f4f7a;background:linear-gradient(160deg,#e6f6ff,#a9d6f5 55%,#7fb8e8);height:100vh;height:100dvh;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:18px}
+button,a.btn{font-family:inherit;cursor:pointer;border:2px solid #fff;border-radius:14px;background:linear-gradient(135deg,#4aa3e8,#2474c4);color:#fff;font-size:16px;font-weight:600;padding:12px 26px;box-shadow:0 6px 16px #1f5f9a44;text-decoration:none;display:inline-block}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.frame{position:relative;z-index:1;width:100%;max-width:420px;height:100%;max-height:720px;background:#ffffff66;border:6px solid #ffffffaa;border-radius:28px;box-shadow:0 20px 50px #1f5f9a33;padding:22px;display:flex}
+.frame:before{content:"";position:absolute;inset:7px;border:2px solid #6fb3e8;border-radius:18px;pointer-events:none}
+.page{display:none;flex:1;min-height:0;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:16px;animation:in .6s}
+.page.on{display:flex}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+h1{font-size:25px;font-weight:600;color:#155a94}
+.box{width:100%;border:2px dashed #6fb3e8;border-radius:16px;padding:14px;cursor:pointer}
+.box svg{width:100%;max-width:240px;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+.card{width:100%;background:#fdfeff;border-radius:18px;padding:20px;box-shadow:0 10px 28px #1f5f9a2e}
+.peng{width:120px}
+#letter{flex:0 1 auto;min-height:0;height:100%;display:flex;flex-direction:column;align-items:center;gap:12px}
+#text{flex:1;width:100%;overflow-y:auto;text-align:left;white-space:pre-wrap;font-size:16px;line-height:1.6}
+#next{visibility:hidden}
+.btns{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:18px}
+#yes{transition:all .3s;max-width:100%}
+#no{background:#e8eef3;color:#60788c;box-shadow:none;font-size:14px;padding:9px 20px}
+#music{position:absolute;right:-6px;bottom:-6px;width:46px;height:46px;border-radius:50%;padding:0;z-index:2}
+.snow{position:fixed;top:-30px;color:#fff;pointer-events:none;animation:fall linear forwards;z-index:2;text-shadow:0 0 4px #6fb3e8}
+@keyframes fall{to{transform:translate(40px,110vh) rotate(360deg)}}
+</style>
+<main class="frame">
+
+<section class="page on" id="p1">
+<h1>Pesan buat Kamuu 💌</h1>
+<div class="box" data-go="p2">
+<svg viewBox="0 0 240 160" aria-label="Amplop biru"><rect x="15" y="30" width="210" height="120" rx="14" fill="#d9efff" stroke="#3f8fd0" stroke-width="3"/><path d="M17 148 95 90M223 148 145 90" stroke="#9accf0" stroke-width="3"/><path d="M17 38 120 112 223 38Q220 30 212 30H28Q20 30 17 38Z" fill="#a9d6f8" stroke="#3f8fd0" stroke-width="3"/><circle cx="120" cy="108" r="24" fill="#2f80cc" stroke="#fff" stroke-width="3"/><text x="120" y="118" text-anchor="middle" font-size="30" fill="#fff">❄</text><text x="40" y="24" font-size="24" fill="#fff">❄</text><text x="196" y="20" font-size="18" fill="#fff">❄</text></svg>
+</div>
+<p>Di luar dingin…<br>tapi lebih dingin kalau kamu diemin aku 🥶</p>
+<button data-go="p2">Buka Surat 💌</button>
+</section>
+
+<section class="page" id="p2">
+<h1>Suratnya kebuka ❄️</h1>
+<div class="box" data-go="p3">
+<svg viewBox="0 0 240 190" aria-label="Amplop terbuka"><path d="M20 75 120 8 220 75Z" fill="#8fc6f0" stroke="#3f8fd0" stroke-width="3"/><rect x="42" y="35" width="156" height="110" rx="10" fill="#fff" stroke="#6fb3e8" stroke-width="2"/><text x="120" y="70" text-anchor="middle" font-size="19" font-weight="600" fill="#155a94">Alooo Sayanggg</text><text x="120" y="92" text-anchor="middle" font-size="11" fill="#3f8fd0">baca sampai habis yaa 🤍</text><path d="M20 75 120 138 220 75V172Q220 182 210 182H30Q20 182 20 172Z" fill="#cfe9ff" stroke="#3f8fd0" stroke-width="3"/></svg>
+</div>
+<p>Sekarang baca isinya yaa 🥺</p>
+<button data-go="p3">Baca Surat 🤍</button>
+</section>
+
+<section class="page" id="p3">
+<div class="card" id="letter">
+<div id="text"></div>
+<button id="next" data-go="p4">Lanjut 🤍</button>
+</div>
+</section>
+
+<section class="page" id="p4">
+<div class="card">
+<svg class="peng" viewBox="0 0 160 110" aria-label="Dua penguin berpelukan"><g id="pg"><ellipse cx="55" cy="62" rx="34" ry="42" fill="#27435e"/><ellipse cx="55" cy="70" rx="24" ry="31" fill="#fff"/><circle cx="46" cy="46" r="4" fill="#27435e"/><circle cx="66" cy="46" r="4" fill="#27435e"/><path d="M50 53h12l-6 8Z" fill="#f5a623"/><path d="M28 66q27 12 54 0v10q-27 12-54 0Z" fill="#4aa3e8"/></g><use href="#pg" x="50"/><text x="80" y="18" text-anchor="middle" font-size="18">🤍</text></svg>
+<h1>Mau balikan sama aku? 🥺</h1>
+<p id="hint">Aku kangen kamu. Kasih aku satu kesempatan lagi, ya?</p>
+<div class="btns"><button id="yes">Iya, mau 🤍</button><button id="no">Engga 😭</button></div>
+</div>
+</section>
+
+<section class="page" id="p5">
+<div class="card">
+<h1>Makasihh sayanggg 🥹</h1>
+<p style="margin:14px 0 20px;line-height:1.6">Aku janji bakal buktiin, bukan cuma ngomong.<br>Sekarang chat aku yaa, aku tungguin ❄️🤍</p>
+<a class="btn" href="https://wa.me/6285939644548?s=t&text=Iyaa%2C%20aku%20mau%20balikan%20%F0%9F%A4%8D" target="_blank" rel="noopener">Chat aku di WA 💬</a>
+<p style="margin-top:12px;font-size:13px">+62 859-3964-4548</p>
+</div>
+</section>
+
+<button id="music" aria-label="Putar atau matikan musik">♫</button>
+</main>
+<audio id="song" src="lagu.mp3" loop autoplay preload="auto"></audio>
+<script>
+const $=id=>document.getElementById(id);
+const song=$('song');
+let muted=false;
+const play=()=>{if(!muted)song.play().catch(()=>{})};
+play();
+document.addEventListener('click',e=>{if(!e.target.closest('#music'))play()});
+$('music').onclick=()=>{muted=!song.paused;muted?song.pause():play()};
+song.onplay=()=>$('music').textContent='♫';
+song.onpause=()=>$('music').textContent='🔇';
+
+const letter=`Untuk : Mala 💌
+
+Sayanggg, akuu minta maaf yaaa 🥺
+
+Aku sadar aku udah bikin kamu kecewa, kesel, bahkan sakit hati. Itu salah aku, dan aku ga mau cari-cari alasan.
+
+Sejak kita jauh, rasanya dingin banget. Ga ada yang aku ceritain soal hari aku, ga ada yang ngingetin aku makan, ga ada kamu 🥶
+
+Aku tau kata maaf aja ga cukup. Makanya aku mau berubah: lebih dengerin kamu, lebih sabar, dan ga ngulangin salah yang sama.
+
+Kalau kamu masih mau, aku pengen kita mulai lagi pelan-pelan. Aku masih sayang banget sama kamu 🤍
+
+I'M REALLY SORRY, MY LOVE ❄️
+
+For : Falah`;
+let started=false;
+function type(){
+  if(started)return;started=true;
+  const chars=Array.from(letter),box=$('text');let i=0;
+  const t=setInterval(()=>{
+    box.textContent+=chars[i++];
+    box.scrollTop=box.scrollHeight;
+    if(i>=chars.length){clearInterval(t);$('next').style.visibility='visible'}
+  },45);
+}
+function go(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));
+  if(id==='p3')type();
+}
+document.querySelectorAll('[data-go]').forEach(el=>el.onclick=()=>go(el.dataset.go));
+
+const hints=['Yakin engga? 🥺','Pikirin lagi dongg 😢','Aku kedinginan nih 🥶','Tombol Iya-nya makin gede loh 👀','Udah, pencet Iya aja yaa 🤍'];
+let n=0;
+$('no').onclick=()=>{
+  $('hint').textContent=hints[Math.min(n,hints.length-1)];
+  n++;
+  const k=Math.min(n,7),y=$('yes').style;
+  y.fontSize=16+k*5+'px';y.padding=12+k*6+'px '+(26+k*6)+'px';
+  if(n>=3)document.querySelector('#p4 .peng').style.display='none';
+};
+$('yes').onclick=()=>{go('p5');for(let i=0;i<60;i++)setTimeout(flake,i*40,i%2?'🤍':'💙')};
+
+function flake(c){
+  const s=document.createElement('span');s.className='snow';s.textContent=typeof c==='string'?c:'❄';
+  s.style.left=Math.random()*100+'vw';s.style.fontSize=10+Math.random()*16+'px';
+  s.style.animationDuration=4+Math.random()*5+'s';
+  document.body.appendChild(s);s.onanimationend=()=>s.remove();
+}
+setInterval(flake,300);
+</script>
+</body></html>
